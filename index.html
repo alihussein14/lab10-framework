@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Lab 10 – Framework Page (Materialize)</title>
+
+    <!-- Materialize CSS Framework (CDN) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Poppins', sans-serif; padding-bottom: 40px; }
+        .page-title { margin-top: 40px; font-size: 40px; font-weight: 600; text-align: center; }
+        .section-title { font-size: 28px; font-weight: 600; margin-top: 30px; }
+        .content-box {
+            background: #f0f0f0; padding: 25px; border-radius: 10px; margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body class="container">
+
+    <h1 class="page-title">My Web Page Using the Materialize Framework</h1>
+
+    <!-- 1: Framework Installation -->
+    <h2 class="section-title">1. How I Installed the Framework</h2>
+    <div class="content-box">
+        <p>
+            I used <strong>Materialize CSS</strong>, a front-end framework that works through a CDN.
+            Since GitHub Pages only supports static files, this method is perfect.
+        </p>
+
+        <p>To install Materialize, I added this line inside the &lt;head&gt;:</p>
+
+        <pre><code>&lt;link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet"&gt;</code></pre>
+
+        <p>
+            No npm, no server, no backend — the framework loads automatically from the CDN.
+        </p>
+    </div>
+
+    <!-- 2: How page was built -->
+    <h2 class="section-title">2. How I Built This Page</h2>
+    <div class="content-box">
+        <p>
+            After linking Materialize, I built the page using its grid structure and styles.
+            I added my own custom CSS to improve spacing and typography.
+        </p>
+
+        <ol>
+            <li>Created a folder and added <code>index.html</code>.</li>
+            <li>Used Materialize for layout and components.</li>
+            <li>Used Git + GitHub to upload the page.</li>
+            <li>Enabled GitHub Pages to host it live online.</li>
+        </ol>
+    </div>
+
+    <!-- 3: Difficulties -->
+    <h2 class="section-title">3. Difficulties & Solutions</h2>
+    <div class="content-box">
+        <p>
+            My first issue was choosing a framework that didn’t require installation like Angular or React.
+            GitHub Pages cannot run build tools.
+        </p>
+
+        <p>
+            I solved this by using Materialize, which works through a simple CDN link and requires no backend.
+        </p>
+
+        <p>
+            My second difficulty was making sure the page displayed correctly on GitHub Pages.
+            At first the CSS didn’t load because the filename wasn’t <strong>index.html</strong>.
+            Renaming the file fixed the issue.
+        </p>
+    </div>
+
+</body>
+</html>
